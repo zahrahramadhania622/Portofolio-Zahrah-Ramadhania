@@ -1,0 +1,701 @@
+<!DOCTYPE html>
+<html lang="id" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Zahrah Ramadhania Hasananda — Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet" />
+  <script src="https://unpkg.com/@phosphor-icons/web"></script>
+</head>
+<body>
+
+  <!-- ========== HEADER / NAV ========== -->
+  <header class="site-header" id="site-header">
+    <div class="header-inner">
+      <a href="#home" class="logo">ZRH<span class="logo-dot">.</span></a>
+      <nav class="nav-links" id="nav-links">
+        <a href="#home"      class="nav-link active">Home</a>
+        <a href="#cv"        class="nav-link">CV</a>
+        <a href="#portfolio" class="nav-link">Portfolio</a>
+        <a href="#skills"    class="nav-link">Skills</a>
+        <a href="#contact"   class="nav-link">Contact</a>
+      </nav>
+      <div class="header-actions">
+        <button class="theme-toggle" id="theme-toggle" aria-label="Toggle dark mode">
+          <i class="ph ph-sun" id="theme-icon"></i>
+        </button>
+        <button class="hamburger" id="hamburger" aria-label="Open menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Nav Overlay -->
+  <div class="mobile-nav" id="mobile-nav">
+    <button class="mobile-nav-close" id="mobile-nav-close"><i class="ph ph-x"></i></button>
+    <nav class="mobile-nav-links">
+      <a href="#home"      class="mobile-nav-link">Home</a>
+      <a href="#cv"        class="mobile-nav-link">CV</a>
+      <a href="#portfolio" class="mobile-nav-link">Portfolio</a>
+      <a href="#skills"    class="mobile-nav-link">Skills</a>
+      <a href="#contact"   class="mobile-nav-link">Contact</a>
+    </nav>
+  </div>
+
+  <main>
+
+    <!-- ========== SECTION 1: HOME / HERO ========== -->
+    <section class="hero" id="home">
+      <div class="hero-bg-text">ZAHRAH</div>
+      <div class="blob blob-1"></div>
+      <div class="blob blob-2"></div>
+      <div class="blob blob-3"></div>
+
+      <div class="hero-content">
+        <div class="hero-image-wrapper fade-in-up" style="animation-delay:.1s">
+          <div class="hero-image-frame">
+            <img src="profile-photo.jpg" alt="Zahrah Ramadhania Hasananda" class="hero-photo" />
+          </div>
+          <div class="hero-dots"></div>
+        </div>
+
+        <div class="hero-text">
+          <p class="hero-eyebrow fade-in-up" style="animation-delay:.2s">Hello, I'm</p>
+          <h1 class="hero-name fade-in-up" style="animation-delay:.3s">
+            Zahrah<br /><em>Ramadhania Hasananda</em>
+          </h1>
+          <p class="hero-role fade-in-up" style="animation-delay:.4s">
+            Civil Infrastructure Engineering - Institute Technology Sepuluh Nopember
+          </p>
+          <p class="hero-tagline fade-in-up" style="animation-delay:.5s">
+            Passionate about managerial excellence, empathetic leadership, and creating meaningful impact through every initiative.<br />
+          </p>
+          <div class="hero-badges fade-in-up" style="animation-delay:.55s">
+            <span class="badge badge-pink"><i class="ph ph-buildings"></i> ITS Surabaya</span>
+            <span class="badge badge-blue"><i class="ph ph-map-pin"></i> Blora, Jawa Tengah</span>
+          </div>
+          <div class="hero-ctas fade-in-up" style="animation-delay:.65s">
+            <a href="#portfolio" class="btn btn-primary">Lihat Portfolio</a>
+            <a href="#cv"        class="btn btn-outline">Lihat CV</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-scroll-hint fade-in-up" style="animation-delay:.9s">
+        <span>Scroll</span>
+        <div class="scroll-line"></div>
+      </div>
+    </section>
+
+    <!-- ========== SECTION 2: CV / RESUME ========== -->
+    <section class="cv-section" id="cv">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-label">02 — Curriculum Vitae</span>
+          <h2 class="section-title">Resume<em> Lengkap</em></h2>
+        </div>
+
+        <div class="cv-wrapper reveal">
+          <!-- Sidebar -->
+          <aside class="cv-sidebar">
+            <div class="cv-photo-block">
+              <div class="cv-photo">
+                <img src="profile-photo.jpg" alt="Zahrah Ramadhania" class="cv-photo-img" />
+              </div>
+              <h3 class="cv-name">Zahrah Ramadhania<br />Hasananda</h3>
+              <p class="cv-title-tag">Civil Infrastructure Eng. Student</p>
+            </div>
+
+            <div class="cv-block">
+              <h4 class="cv-block-title"><i class="ph ph-map-pin"></i> Kontak</h4>
+              <ul class="cv-list">
+                <li><i class="ph ph-envelope-simple"></i> zahrahramadhania622@gmail.com</li>
+                <li><i class="ph ph-phone"></i> +62 821-3723-7396</li>
+                <li><i class="ph ph-map-trifold"></i> Blora, Jawa Tengah</li>
+              </ul>
+            </div>
+
+            <div class="cv-block">
+              <h4 class="cv-block-title"><i class="ph ph-star"></i> Keahlian Utama</h4>
+              <div class="cv-tags">
+                <span class="tag tag-pink">MS Word</span>
+                <span class="tag tag-blue">Excel</span>
+                <span class="tag tag-yellow">PowerPoint</span>
+                <span class="tag tag-pink">AutoCAD</span>
+                <span class="tag tag-blue">ArcGIS</span>
+                <span class="tag tag-yellow">Hec-Ras</span>
+                <span class="tag tag-pink">Public Speaking</span>
+                <span class="tag tag-blue">Manajemen Keuangan</span>
+              </div>
+            </div>
+
+            <div class="cv-block">
+              <h4 class="cv-block-title"><i class="ph ph-globe"></i> Bahasa</h4>
+              <ul class="cv-list">
+                <li>Bahasa Indonesia — Natif</li>
+                <li>English — Profesional</li>
+              </ul>
+            </div>
+
+            <a href="Zahrah Ramadhania Hasananda-resume.pdf" target="_blank" rel="noopener noreferrer"
+               class="btn btn-primary btn-full download-btn">
+              <i class="ph ph-file-pdf"></i> Lihat CV (PDF)
+            </a>
+          </aside>
+
+          <!-- Main Content -->
+          <div class="cv-main">
+
+            <div class="cv-block">
+              <h4 class="cv-block-title bordered"><i class="ph ph-user"></i> Professional Summary</h4>
+              <p class="cv-paragraph">
+                Saya memiliki semangat yang kuat untuk mengembangkan kemampuan, terutama di bidang manajerial. Aktif terlibat dalam berbagai organisasi dan sering berpartisipasi dalam kegiatan kepanitiaan di ITS. Keterlibatan aktif tersebut telah memperkaya keterampilan manajerial saya. Selain itu, saya memiliki tingkat empati yang tinggi dan kemampuan sosial yang kuat, sehingga mudah berinteraksi dengan orang lain dan dapat diandalkan.
+              </p>
+            </div>
+
+            <div class="cv-block">
+              <h4 class="cv-block-title bordered"><i class="ph ph-graduation-cap"></i> Pendidikan</h4>
+              <div class="cv-timeline">
+                <div class="timeline-item">
+                  <div class="timeline-dot dot-pink"></div>
+                  <div class="timeline-content">
+                    <span class="timeline-period">Jul 2022 — Sekarang</span>
+                    <h5>S1 Terapan — Teknik Infrastruktur Sipil</h5>
+                    <p>Institut Teknologi Sepuluh Nopember (ITS), Surabaya, Jawa Timur</p>
+                    <ul class="cv-exp-list">
+                      <li>Menjadi Bendahara HMDS tahun 2024–2025</li>
+                      <li>Menjadi Bendahara KJI KBGI ITS 2024</li>
+                      <li>Menjadi pembicara pada acara LKMM-TD Departemen Teknik Infrastruktur Sipil 2025</li>
+                    </ul>
+                  </div>
+                </div>
+                <div class="timeline-item">
+                  <div class="timeline-dot dot-blue"></div>
+                  <div class="timeline-content">
+                    <span class="timeline-period">Jul 2019 — Mei 2022</span>
+                    <h5>SMA — Jurusan IPA</h5>
+                    <p>SMA Negeri 1 Cepu, Blora, Jawa Tengah</p>
+                    <ul class="cv-exp-list">
+                      <li>Meraih 9 piala pada Jambore Cabang 2019</li>
+                      <li>Anggota aktif Dewan Ambalan SMAN 1 Cepu 2019–2021</li>
+                      <li>Anggota aktif Dewan Kerja Ranting Kecamatan Cepu 2020–2021</li>
+                    </ul>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="cv-block">
+              <h4 class="cv-block-title bordered"><i class="ph ph-briefcase"></i> Pengalaman Kerja</h4>
+              <div class="cv-timeline">
+                <div class="timeline-item">
+                  <div class="timeline-dot dot-yellow"></div>
+                  <div class="timeline-content">
+                    <span class="timeline-period">Jul 2025 — Nov 2025</span>
+                    <h5>Internship — PT Vitraha Consindotama-KSO</h5>
+                    <p>Pembangunan Bendungan Cabean, Blora</p>
+                    <ul class="cv-exp-list">
+                      <li>Melaksanakan tugas administrasi dan membantu pekerjaan konsultan, termasuk survei geofon, inventaris, dan quality control pekerjaan Bendungan Cabean</li>
+                      <li>Membantu pencatatan data dan pengoperasian drone untuk kebutuhan pemantauan dan dokumentasi</li>
+                    </ul>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="cv-block">
+              <h4 class="cv-block-title bordered"><i class="ph ph-users-three"></i> Pengalaman Organisasi</h4>
+              <div class="cv-timeline">
+                <div class="timeline-item">
+                  <div class="timeline-dot dot-pink"></div>
+                  <div class="timeline-content">
+                    <span class="timeline-period">Feb 2025 — Des 2025</span>
+                    <h5>Bendahara Umum — HMDS ITS</h5>
+                    <ul class="cv-exp-list">
+                      <li>Mengelola anggaran dan arus kas organisasi secara transparan</li>
+                      <li>Menyiapkan dan memantau realisasi penggunaan dana sesuai rencana</li>
+                      <li>Menyiapkan laporan keuangan periodik dan terdokumentasi</li>
+                    </ul>
+                  </div>
+                </div>
+                <div class="timeline-item">
+                  <div class="timeline-dot dot-blue"></div>
+                  <div class="timeline-content">
+                    <span class="timeline-period">Feb 2025 — Nov 2025</span>
+                    <h5>Staff Ahli Instruktur — Orientasi HMDS</h5>
+                    <ul class="cv-exp-list">
+                      <li>Membimbing dan mengarahkan peserta selama proses pelatihan</li>
+                      <li>Mengevaluasi perkembangan dan pemahaman peserta selama kegiatan</li>
+                    </ul>
+                  </div>
+                </div>
+                <div class="timeline-item">
+                  <div class="timeline-dot dot-yellow"></div>
+                  <div class="timeline-content">
+                    <span class="timeline-period">Feb 2024 — Feb 2025</span>
+                    <h5>Bendahara Umum — KJI KBGI ITS</h5>
+                    <ul class="cv-exp-list">
+                      <li>Mengelola anggaran dan arus kas KJI KBGI secara transparan</li>
+                      <li>Menyiapkan dan memantau realisasi penggunaan dana sesuai rencana</li>
+                      <li>Menyiapkan laporan keuangan periodik dan terdokumentasi</li>
+                    </ul>
+                  </div>
+                </div>
+                <div class="timeline-item">
+                  <div class="timeline-dot dot-pink"></div>
+                  <div class="timeline-content">
+                    <span class="timeline-period">Jan 2024 — Des 2024</span>
+                    <h5>Staff Ahli Divisi Perlengkapan — D'village 13th Edition</h5>
+                    <ul class="cv-exp-list">
+                      <li>Menyusun rencana kebutuhan perlengkapan acara secara detail dan terstruktur</li>
+                      <li>Mengawasi pengadaan, distribusi, dan penggunaan perlengkapan selama acara</li>
+                      <li>Mengevaluasi kelengkapan dan kondisi perlengkapan serta memastikan pengembaliannya</li>
+                    </ul>
+                  </div>
+                </div>
+                <div class="timeline-item">
+                  <div class="timeline-dot dot-blue"></div>
+                  <div class="timeline-content">
+                    <span class="timeline-period">Jun 2024 — Des 2024</span>
+                    <h5>Wakil Bendahara — HMDS ITS</h5>
+                    <ul class="cv-exp-list">
+                      <li>Membantu manajemen anggaran dan administrasi keuangan</li>
+                      <li>Mengendalikan pengeluaran dan mengelola kas kecil</li>
+                      <li>Mendukung penyusunan laporan keuangan dan menggantikan bendahara saat dibutuhkan</li>
+                    </ul>
+                  </div>
+                </div>
+                <div class="timeline-item">
+                  <div class="timeline-dot dot-yellow"></div>
+                  <div class="timeline-content">
+                    <span class="timeline-period">Apr 2024 — Sep 2024</span>
+                    <h5>Wakil Sekretaris — VOITS FEST</h5>
+                    <ul class="cv-exp-list">
+                      <li>Menyusun, mengelola, dan mengarsipkan seluruh administrasi acara (korespondensi, proposal, notulensi)</li>
+                      <li>Mengatur jadwal kegiatan dan mendokumentasikan hasil rapat serta keputusan panitia</li>
+                    </ul>
+                  </div>
+                </div>
+                <div class="timeline-item">
+                  <div class="timeline-dot dot-pink"></div>
+                  <div class="timeline-content">
+                    <span class="timeline-period">Jun 2023 — Nov 2023</span>
+                    <h5>Medical Staff — D'village 12th Edition</h5>
+                    <ul class="cv-exp-list">
+                      <li>Menyediakan kebutuhan medis selama kegiatan berlangsung</li>
+                      <li>Memantau kondisi peserta dan menangani kejadian darurat</li>
+                    </ul>
+                  </div>
+                </div>
+                <div class="timeline-item">
+                  <div class="timeline-dot dot-blue"></div>
+                  <div class="timeline-content">
+                    <span class="timeline-period">Sep 2023</span>
+                    <h5>Staff Konsumsi — Wisuda ke-128 DTIS</h5>
+                    <ul class="cv-exp-list">
+                      <li>Mengelola inventaris makanan, minuman, dan perlengkapan konsumsi</li>
+                      <li>Memantau inventaris untuk memastikan ketersediaan barang yang dibutuhkan</li>
+                    </ul>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== SECTION 3: PORTFOLIO ========== -->
+    <section class="portfolio-section" id="portfolio">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-label">03 — Portfolio</span>
+          <h2 class="section-title">Selected<em> Works</em></h2>
+        </div>
+
+        <div class="portfolio-filter reveal">
+          <button class="filter-btn active" data-filter="all">All</button>
+          <button class="filter-btn" data-filter="organisasi">Organisasi</button>
+          <button class="filter-btn" data-filter="kepanitiaan">Kepanitiaan</button>
+          <button class="filter-btn" data-filter="teknik">Teknik</button>
+        </div>
+
+        <div class="portfolio-grid">
+          <article class="project-card reveal" data-category="organisasi">
+            <div class="project-img">
+              <img src="Bendahara Umum HMDS.jpg" alt="Kegiatan Bendahara Umum HMDS ITS" class="project-photo" />
+              <div class="project-overlay"><p>Keuangan & Manajemen</p></div>
+            </div>
+            <div class="project-info">
+              <h3 class="project-title">Bendahara Umum HMDS ITS 2024–2025</h3>
+              <p class="project-desc">Mengelola anggaran dan arus kas Himpunan Mahasiswa Departemen Sipil ITS secara transparan. Menyusun laporan keuangan periodik dan memastikan realisasi penggunaan dana sesuai rencana kerja organisasi.</p>
+              <div class="project-tags">
+                <span>Keuangan</span><span>Manajemen</span><span>Excel</span>
+              </div>
+              <div class="project-actions">
+                <a href="certificates/sertifikat-bendum-hmds.pdf" class="btn btn-outline btn-sm" target="_blank" rel="noopener noreferrer">
+                  <i class="ph ph-seal-check"></i> Lihat Sertifikat
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card reveal" data-category="organisasi">
+            <div class="project-img">
+              <img src="Foto Kegiatan KJI KBGI.jpg" alt="Kegiatan KJI KBGI ITS 2024" class="project-photo" />
+              <div class="project-overlay"><p>Event Management</p></div>
+            </div>
+            <div class="project-info">
+              <h3 class="project-title">KJI KBGI ITS 2024 — Kompetisi Nasional</h3>
+              <p class="project-desc">Menjabat sebagai Bendahara Umum pada kompetisi bergengsi KJI (Kompetisi Jembatan Indonesia) dan KBGI (Kompetisi Bangunan Gedung Indonesia) tingkat nasional yang diselenggarakan ITS Surabaya.</p>
+              <div class="project-tags">
+                <span>Keuangan</span><span>Nasional</span><span>Teknik Sipil</span>
+              </div>
+              <div class="project-actions">
+                <a href="Sertifikat KJI KBGI.pdf" class="btn btn-outline btn-sm" target="_blank" rel="noopener noreferrer">
+                  <i class="ph ph-seal-check"></i> Lihat Sertifikat
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card reveal" data-category="kepanitiaan">
+            <div class="project-img">
+              <img src="Foto Dvillage 13.jpg" alt="Kegiatan D'village 13th Edition" class="project-photo" />
+              <div class="project-overlay"><p>Logistik & Perlengkapan</p></div>
+            </div>
+            <div class="project-info">
+              <h3 class="project-title">D'village 13th Edition — Perlengkapan</h3>
+              <p class="project-desc">Berperan sebagai Staff Ahli Divisi Perlengkapan, mengatur pengadaan, distribusi, dan pengembalian seluruh perlengkapan acara secara sistematis. Memastikan semua kebutuhan acara terpenuhi tepat waktu.</p>
+              <div class="project-tags">
+                <span>Logistik</span><span>Perencanaan</span><span>Event</span>
+              </div>
+              <div class="project-actions">
+                <a href="SERTIFIKAT DVillage 13.pdf" class="btn btn-outline btn-sm" target="_blank" rel="noopener noreferrer">
+                  <i class="ph ph-seal-check"></i> Lihat Sertifikat
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card reveal" data-category="kepanitiaan">
+            <div class="project-img">
+              <img src="Foto Elder.jpg" alt="Kegiatan Expert Staff HMDS Orientation" class="project-photo" />
+              <div class="project-overlay"><p>Leadership & Training</p></div>
+            </div>
+            <div class="project-info">
+              <h3 class="project-title">Expert Staff of Instructor Committee — HMDS Orientation</h3>
+              <p class="project-desc">Bertugas mendukung proses orientasi HMDS, membantu instruktur dalam pendampingan peserta, serta memastikan alur kegiatan berjalan tertib dan sesuai arahan kepanitiaan.</p>
+              <div class="project-tags">
+                <span>Mentoring</span><span>Koordinasi</span><span>Organisasi</span>
+              </div>
+              <div class="project-actions">
+                <a href="SERTIFIKAT HMDS ORIENTATION 2025.pdf" class="btn btn-outline btn-sm" target="_blank" rel="noopener noreferrer">
+                  <i class="ph ph-seal-check"></i> Lihat Sertifikat
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card reveal" data-category="teknik">
+            <div class="project-img">
+              <img src="Magang.jpg" alt="Kegiatan magang Bendungan Cabean Blora" class="project-photo" />
+              <div class="project-overlay"><p>Civil Engineering</p></div>
+            </div>
+            <div class="project-info">
+              <h3 class="project-title">Magang — Bendungan Cabean, Blora</h3>
+              <p class="project-desc">Melaksanakan magang di PT Vitraha Consindotama-KSO pada proyek pembangunan Bendungan Cabean. Terlibat langsung dalam survei geofon, quality control, administrasi proyek, dan operasional drone untuk dokumentasi.</p>
+              <div class="project-tags">
+                <span>AutoCAD</span><span>QC</span><span>Drone Ops</span>
+              </div>
+              <div class="project-actions">
+                <a href="certificates/sertifikat-magang-bendungan-cabean.pdf" class="btn btn-outline btn-sm" target="_blank" rel="noopener noreferrer">
+                  <i class="ph ph-seal-check"></i> Lihat Sertifikat
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card reveal" data-category="kepanitiaan">
+            <div class="project-img">
+              <img src="VOITSFEST2024.jpg" alt="Kegiatan VOITS FEST 2024" class="project-photo" />
+              <div class="project-overlay"><p>Sekretariat</p></div>
+            </div>
+            <div class="project-info">
+              <h3 class="project-title">VOITS FEST 2024 — Wakil Sekretaris</h3>
+              <p class="project-desc">Menjadi Wakil Sekretaris pada festival VOITS FEST. Bertanggung jawab atas seluruh administrasi kepanitiaan, pengarsipan dokumen, penyusunan jadwal kegiatan, dan dokumentasi rapat panitia.</p>
+              <div class="project-tags">
+                <span>Administrasi</span><span>Sekretariat</span><span>Dokumentasi</span>
+              </div>
+              <div class="project-actions">
+                <a href="Sertif Voits.pdf" class="btn btn-outline btn-sm" target="_blank" rel="noopener noreferrer">
+                  <i class="ph ph-seal-check"></i> Lihat Sertifikat
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card reveal" data-category="kepanitiaan">
+            <div class="project-img">
+              <img src="Foto Dvillage 12.jpg" alt="Kegiatan D'village 12th Edition" class="project-photo" />
+              <div class="project-overlay"><p>Medical Team</p></div>
+            </div>
+            <div class="project-info">
+              <h3 class="project-title">D'village 12th Edition</h3>
+              <p class="project-desc">Berperan sebagai Medical Staff, memastikan kesiapan kebutuhan medis selama kegiatan, memantau kondisi peserta, dan membantu penanganan jika terjadi kondisi darurat.</p>
+              <div class="project-tags">
+                <span>Respons Cepat</span><span>Care</span><span>Event</span>
+              </div>
+              <div class="project-actions">
+                <a href="SERTIFIKAT DVILLAGE 12.pdf" class="btn btn-outline btn-sm" target="_blank" rel="noopener noreferrer">
+                  <i class="ph ph-seal-check"></i> Lihat Sertifikat
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card reveal" data-category="kepanitiaan">
+            <div class="project-img">
+              <img src="Foto Kegiatan Panitia Wisuda.jpg" alt="Kegiatan 128th DTIS Graduation Ceremony" class="project-photo" />
+              <div class="project-overlay"><p>Konsumsi</p></div>
+            </div>
+            <div class="project-info">
+              <h3 class="project-title">128th DTIS Graduation Ceremony</h3>
+              <p class="project-desc">Bertugas sebagai Staff Konsumsi, membantu pengelolaan inventaris makanan dan minuman serta memastikan kebutuhan konsumsi kegiatan tersedia dan terdistribusi dengan baik.</p>
+              <div class="project-tags">
+                <span>Logistik</span><span>Inventaris</span><span>Koordinasi</span>
+              </div>
+              <div class="project-actions">
+                <a href="Sertif Wisuda.pdf" class="btn btn-outline btn-sm" target="_blank" rel="noopener noreferrer">
+                  <i class="ph ph-seal-check"></i> Lihat Sertifikat
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card reveal" data-category="organisasi">
+            <div class="project-img">
+              <img src="Bendahara 2 HMDS ITS.jpeg" alt="Kegiatan Wakil Bendahara HMDS ITS 2024" class="project-photo" />
+              <div class="project-overlay"><p>Manajemen Keuangan</p></div>
+            </div>
+            <div class="project-info">
+              <h3 class="project-title">Wakil Bendahara HMDS ITS 2024</h3>
+              <p class="project-desc">Mendukung pengelolaan anggaran dan administrasi keuangan HMDS ITS, melakukan kontrol pengeluaran, serta membantu penyusunan laporan keuangan agar penggunaan dana tetap tertib dan akuntabel.</p>
+              <div class="project-tags">
+                <span>Keuangan</span><span>Administrasi</span><span>Organisasi</span>
+              </div>
+              <div class="project-actions">
+                <a href="Sertif HMDS Bendahara 2.pdf" class="btn btn-outline btn-sm" target="_blank" rel="noopener noreferrer">
+                  <i class="ph ph-seal-check"></i> Lihat Sertifikat
+                </a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== SECTION 4: SKILLS ========== -->
+    <section class="skills-section" id="skills">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-label">04 — Keahlian</span>
+          <h2 class="section-title">Skills &amp;<em> Tools</em></h2>
+        </div>
+
+        <div class="skills-layout">
+          <div class="skills-col reveal">
+            <h3 class="skills-col-title">Hard Skills</h3>
+            <div class="skill-bars">
+              <div class="skill-item" data-pct="90">
+                <div class="skill-meta">
+                  <span>MS Office (Word, Excel, PPT)</span><span class="skill-pct">90%</span>
+                </div>
+                <div class="skill-bar"><div class="skill-fill fill-pink"></div></div>
+              </div>
+              <div class="skill-item" data-pct="82">
+                <div class="skill-meta">
+                  <span>Manajemen Keuangan Organisasi</span><span class="skill-pct">82%</span>
+                </div>
+                <div class="skill-bar"><div class="skill-fill fill-blue"></div></div>
+              </div>
+              <div class="skill-item" data-pct="78">
+                <div class="skill-meta">
+                  <span>AutoCAD</span><span class="skill-pct">78%</span>
+                </div>
+                <div class="skill-bar"><div class="skill-fill fill-yellow"></div></div>
+              </div>
+              <div class="skill-item" data-pct="72">
+                <div class="skill-meta">
+                  <span>ArcGIS</span><span class="skill-pct">72%</span>
+                </div>
+                <div class="skill-bar"><div class="skill-fill fill-pink"></div></div>
+              </div>
+              <div class="skill-item" data-pct="65">
+                <div class="skill-meta">
+                  <span>Hec-Ras</span><span class="skill-pct">65%</span>
+                </div>
+                <div class="skill-bar"><div class="skill-fill fill-blue"></div></div>
+              </div>
+              <div class="skill-item" data-pct="74">
+                <div class="skill-meta">
+                  <span>Editing Foto &amp; Video Konten</span><span class="skill-pct">74%</span>
+                </div>
+                <div class="skill-bar"><div class="skill-fill fill-yellow"></div></div>
+              </div>
+            </div>
+          </div>
+
+          <div class="skills-col reveal">
+            <h3 class="skills-col-title">Soft Skills</h3>
+            <div class="soft-skills-grid">
+              <div class="soft-card soft-pink">
+                <i class="ph ph-microphone-stage"></i>
+                <h4>Public Speaking</h4>
+                <p>Terbiasa berbicara di depan umum, termasuk sebagai pembicara resmi pada acara LKMM-TD ITS 2025.</p>
+              </div>
+              <div class="soft-card soft-blue">
+                <i class="ph ph-users-three"></i>
+                <h4>Teamwork & Leadership</h4>
+                <p>Berpengalaman memimpin dan berkolaborasi dalam berbagai tim kepanitiaan dan organisasi di ITS.</p>
+              </div>
+              <div class="soft-card soft-yellow">
+                <i class="ph ph-lightbulb"></i>
+                <h4>Logical & Creative Thinking</h4>
+                <p>Mampu berpikir analitis dan kreatif dalam menghadapi tantangan organisasi dan mengambil keputusan.</p>
+              </div>
+              <div class="soft-card soft-pink">
+                <i class="ph ph-heart"></i>
+                <h4>Empati Tinggi</h4>
+                <p>Memiliki kepedulian sosial yang tinggi dan mampu memahami situasi dari berbagai sudut pandang.</p>
+              </div>
+              <div class="soft-card soft-blue">
+                <i class="ph ph-clock-countdown"></i>
+                <h4>Manajemen Waktu</h4>
+                <p>Disiplin dan terorganisir dalam mengelola berbagai tanggung jawab organisasi dan perkuliahan secara bersamaan.</p>
+              </div>
+              <div class="soft-card soft-yellow">
+                <i class="ph ph-arrows-clockwise"></i>
+                <h4>Adaptabilitas</h4>
+                <p>Cepat beradaptasi dengan lingkungan dan peran baru, senang mempelajari hal-hal baru yang menantang.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="tools-row reveal">
+          <h3 class="skills-col-title centered">Tools &amp; Aplikasi</h3>
+          <div class="tools-icons">
+            <div class="tool-icon tool-pink"><i class="ph ph-file-doc"></i><span>MS Word</span></div>
+            <div class="tool-icon tool-blue"><i class="ph ph-table"></i><span>Excel</span></div>
+            <div class="tool-icon tool-yellow"><i class="ph ph-projector-screen-chart"></i><span>PowerPoint</span></div>
+            <div class="tool-icon tool-pink"><i class="ph ph-ruler"></i><span>AutoCAD</span></div>
+            <div class="tool-icon tool-blue"><i class="ph ph-globe-hemisphere-east"></i><span>ArcGIS</span></div>
+            <div class="tool-icon tool-yellow"><i class="ph ph-waves"></i><span>Hec-Ras</span></div>
+            <div class="tool-icon tool-pink"><i class="ph ph-video-camera"></i><span>Video Edit</span></div>
+            <div class="tool-icon tool-blue"><i class="ph ph-drone"></i><span>Drone Ops</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== SECTION 5: CONTACT ========== -->
+    <section class="contact-section" id="contact">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-label">05 — Kontak</span>
+          <h2 class="section-title">Let's<em> Connect</em></h2>
+        </div>
+
+        <div class="contact-layout">
+          <div class="contact-info reveal">
+            <p class="contact-intro">
+              Terbuka untuk peluang kolaborasi, magang, atau diskusi seputar teknik sipil, manajemen organisasi, dan kepemimpinan. Jangan ragu untuk menghubungi!
+            </p>
+            <div class="contact-links">
+              <a href="mailto:zahrahramadhania622@gmail.com" class="contact-link link-pink">
+                <i class="ph ph-envelope-simple"></i>
+                <div>
+                  <span class="cl-label">Email</span>
+                  <span class="cl-value">zahrahramadhania622@gmail.com</span>
+                </div>
+              </a>
+              <a href="tel:+6282137237396" class="contact-link link-blue">
+                <i class="ph ph-phone"></i>
+                <div>
+                  <span class="cl-label">Telepon / WhatsApp</span>
+                  <span class="cl-value">+62 821-3723-7396</span>
+                </div>
+              </a>
+              <a href="#" class="contact-link link-yellow">
+                <i class="ph ph-map-pin"></i>
+                <div>
+                  <span class="cl-label">Lokasi</span>
+                  <span class="cl-value">Blora, Jawa Tengah — Indonesia</span>
+                </div>
+              </a>
+            </div>
+          </div>
+
+          <form class="contact-form reveal" id="contact-form">
+            <div class="form-group">
+              <label for="name">Nama</label>
+              <input type="text" id="name" name="name" placeholder="Nama Anda" required />
+            </div>
+            <div class="form-group">
+              <label for="email">Email</label>
+              <input type="email" id="email" name="email" placeholder="email@contoh.com" required />
+            </div>
+            <div class="form-group">
+              <label for="message">Pesan</label>
+              <textarea id="message" name="message" rows="5" placeholder="Halo Zahrah, saya ingin mendiskusikan..." required></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary btn-full">
+              <i class="ph ph-paper-plane-tilt"></i> Kirim Pesan
+            </button>
+            <div class="form-success" id="form-success">
+              <i class="ph ph-check-circle"></i> Pesan terkirim! Zahrah akan segera menghubungi Anda.
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ========== FOOTER ========== -->
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <a href="#home" class="logo">zar<span class="logo-dot">.</span></a>
+        <p>Zahrah Ramadhania Hasananda — ITS Surabaya</p>
+      </div>
+      <div class="footer-links">
+        <a href="#home">Home</a>
+        <a href="#cv">CV</a>
+        <a href="#portfolio">Portfolio</a>
+        <a href="#skills">Skills</a>
+        <a href="#contact">Contact</a>
+      </div>
+      <div class="footer-social">
+        <a href="mailto:zahrahramadhania622@gmail.com" aria-label="Email">
+          <i class="ph ph-envelope-simple"></i>
+        </a>
+        <a href="tel:+6282137237396" aria-label="Phone">
+          <i class="ph ph-phone"></i>
+        </a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2025 Zahrah Ramadhania Hasananda. Crafted with care.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
